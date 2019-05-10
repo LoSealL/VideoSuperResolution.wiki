@@ -1,6 +1,6 @@
 Pretrained Models
 ### VSRTorch
+1. [CARN](https://github.com/LoSealL/VideoSuperResolution/wiki/CARN)
 1. [ESRGAN](https://github.com/LoSealL/VideoSuperResolution/wiki/ESRGAN)
 1. [TecoGAN](https://github.com/LoSealL/VideoSuperResolution/wiki/TecoGAN)
-1. SOF-VSR
-1. CARN
+1. [SOF-VSR](https://github.com/LoSealL/VideoSuperResolution/wiki/SOF-VSR)
