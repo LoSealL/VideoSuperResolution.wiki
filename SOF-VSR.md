@@ -9,5 +9,5 @@ python prepare_data.py --filter vid4 --data_dir=./Data
 Test model:
 ```bash
 cd VSRTorch
-python eval.py sofvsr --cuda --pth ../Results/TecoPSNR.pth -t ../Data/vid4/input
+python eval.py sofvsr --cuda --pth ../Results/SOFVSR_x4.pth -t ../Data/vid4/input
 ```
