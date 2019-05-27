@@ -8,3 +8,4 @@ Pretrained Models
 1. [TecoGAN](https://github.com/LoSealL/VideoSuperResolution/wiki/TecoGAN)
 1. [SOF-VSR](https://github.com/LoSealL/VideoSuperResolution/wiki/SOF-VSR)
 1. [FRVSR](https://github.com/LoSealL/VideoSuperResolution/wiki/FRVSR)
+1. [RBPN](https://github.com/LoSealL/VideoSuperResolution/wiki/RBPN)
