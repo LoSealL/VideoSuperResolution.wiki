@@ -14,6 +14,6 @@ cd VSRTorch
 models=(srcnn espcn vdsr drcn drrn)
 for m in ${models[@]}
 do
-  python eval.py $m --cuda --pth ../Results/${m}_ep0200.pth -t set5 set14 bsd100 urban100
+  python eval.py $m --cuda --pth ../Results/${m}_ep0200.pth --channel 3 -t set5 set14 bsd100 urban100
 done
 ```
