@@ -13,3 +13,5 @@ Welcome to the VideoSuperResolution wiki!
 
    5. Parsing new data structure
    6. [Designing new model](https://github.com/LoSealL/VideoSuperResolution/wiki/Design-new-model)
+
+4. New Features
