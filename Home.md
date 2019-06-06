@@ -15,4 +15,5 @@ Welcome to the VideoSuperResolution wiki!
    6. [Designing new model](https://github.com/LoSealL/VideoSuperResolution/wiki/Design-new-model)
 
 4. New Features
-   7. [Global settings](https://github.com/LoSealL/VideoSuperResolution/wiki/New-Features#Environments)
+
+   7. [Global settings](https://github.com/LoSealL/VideoSuperResolution/wiki/New-Features#environment-options)
