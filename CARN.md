@@ -9,5 +9,5 @@ python prepare_data.py --filter set5 --data_dir=./Data
 Test model:
 ```bash
 cd VSRTorch
-python eval.py esrgan --cuda --pth ../Results/carn.pth --multi_scale 1 -t ../Data/Set5_SR/Set5/image_SRF_4/*LR.png
+python eval.py carn --cuda --pth ../Results/carn.pth --multi_scale 1 -t ../Data/Set5_SR/Set5/image_SRF_4/*LR.png
 ```
